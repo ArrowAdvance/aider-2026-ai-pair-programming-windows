@@ -34,7 +34,6 @@ Git is woven into the workflow. Aider asks to create a repository when you start
 
 ## Features
 
-
 - **Chat with explicit context:** Files reach the model only when you add them: aider src/main.py at launch, /add src/**/*.py inside the chat, or /ls to see what is in and what is out. /drop removes files to free tokens and /read-only marks a file as reference material that must not be edited.
 - **Slash commands:** Around fifty built-in commands cover the whole session: /add, /drop, /ls, /diff, /undo, /commit, /git, /run, /test, /lint, /map, /model, /models, /tokens, /context, /web, /paste, /voice, /clear, /reset, /save, /load, /ask, /code, /architect, /chat-mode, /settings and /help. Tab completion lists them as you type.
 - **Repository map:** A tree-sitter map of the whole git repository is attached to every request. It carries the important classes, functions and signatures, is ranked against the current request and is trimmed to fit --map-tokens, so a large project fits in context without pasting whole files.
@@ -166,7 +165,6 @@ Use the download button on this page — it opens the Aider 2026 0.86.0 offline 
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -174,9 +172,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: aider 2026 · aider 2026 free download · aider 2026 full version · aider 2026 offline installer · aider 2026 windows 11 · aider 2026 windows 10 · aider 2026 setup · aider 2026 x64*
 
 ## Credits
 
