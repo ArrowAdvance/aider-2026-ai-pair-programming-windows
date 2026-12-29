@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Aider 2026 logo" width="96"></p>
 <h1 align="center">Aider 2026</h1>
 <p align="center">AI pair programming in the terminal: edits your repo, commits every change with git, and keeps a map of the whole codebase</p>
+<p align="center"><b>Aider 2026 0.86.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.86.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,37 +24,36 @@ Git is woven into the workflow. Aider asks to create a repository when you start
 
 ## Screenshots
 
-![Aider terminal session changing hello to goodbye in hello.py, showing a search-replace diff and the git commit made by aider](screenshots/aider_session.jpg)
+![Aider terminal session changing hello to goodbye in hello.py, showing a search-replace diff and the git commit made by aider](screenshots/aider-2026-1.jpg)
 
-![Aider running a shell command it proposed, creating snake_game.py and asking before running pip install pygame](screenshots/aider_shell_cmd.jpg)
+![Aider running a shell command it proposed, creating snake_game.py and asking before running pip install pygame](screenshots/aider-2026-2.jpg)
 
 <p align="center">
   <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Chat with explicit context:** Files reach the model only when you add them: aider src/main.py at launch, /add src/**/*.py inside the chat, or /ls to see what is in and what is out. /drop removes files to free tokens and /read-only marks a file as reference material that must not be edited.
-
 - **Slash commands:** Around fifty built-in commands cover the whole session: /add, /drop, /ls, /diff, /undo, /commit, /git, /run, /test, /lint, /map, /model, /models, /tokens, /context, /web, /paste, /voice, /clear, /reset, /save, /load, /ask, /code, /architect, /chat-mode, /settings and /help. Tab completion lists them as you type.
-
 - **Repository map:** A tree-sitter map of the whole git repository is attached to every request. It carries the important classes, functions and signatures, is ranked against the current request and is trimmed to fit --map-tokens, so a large project fits in context without pasting whole files.
-
 - **Edit formats the model can handle:** Aider selects an edit format per model and lets you override it with --edit-format: whole (full file rewrite), diff and diff-fenced (search-replace blocks), udiff (unified diff) and editor-diff or editor-whole for architect mode. Diff formats are cheaper on output tokens than whole file rewrites.
-
 - **Architect mode with two models:** /architect hands the planning to an architect model and the actual file edits to an editor model, so a strong reasoning model can design the change while a faster one writes the diff. Add --auto-accept-architect if you want the editor pass to run without a confirmation prompt.
-
 - **Git autocommit and undo:** Every accepted change becomes a git commit with a descriptive message, and pre-existing dirty files are committed first so your edits and aider's never mix. /diff, /undo and /commit cover the common cases, and --no-auto-commits disables the behaviour for people who want to stage by hand.
-
 - **Lint and test loop:** /lint runs your linter and asks the model to fix what it reports; /run runs a shell command and offers to add the output; /test runs tests and feeds the failure back automatically on a non-zero exit. --auto-lint and --auto-test make that loop run after every edit, with commands set by --lint-cmd and --test-cmd.
-
 - **Watch files from your editor:** With --watch-files, aider watches the repo for single line comments that begin or end with AI, AI!, or AI? and treats them as prompts, so you can ask for a change from your IDE while aider stays open in another window.
-
 - **Images, web pages and voice:** Paste or reference an image with /paste, give aider a URL and it scrapes the page to markdown with /web (or straight from your message), and record spoken instructions with /voice or --voice. Reasoning models expose their effort level through /reasoning-effort and /think-tokens.
-
 - **Configuration that survives:** Options live in .aider.conf.yml, read from your home directory, the repo root and the working directory, in that order. API keys go in .env or the environment, --config pins a single file, and --read CONVENTIONS.md loads a standing rules file that is cached with prompt caching.
 
-## How it works
+## What's new in 0.86.0
+
+- **Chat with explicit context**
+- **Slash commands**
+- **Repository map**
+- **Edit formats the model can handle**
+
+## How to install
 
 1. Open PowerShell and run the official installer: powershell -ExecutionPolicy ByPass -c "irm https://aider.chat/install.ps1 | iex". It installs aider in its own environment and pulls Python 3.12 through uv when needed. Alternatives are uv tool install --force --python python3.12 --with pip aider-chat@latest, pipx install aider-chat or a plain pip install aider-chat inside a virtual environment.
 2. Provide a model key. Either set an environment variable in the current session (setx ANTHROPIC_API_KEY sk-... and reopen the terminal) or put ANTHROPIC_API_KEY=sk-... in a .env file in the project. For a local server point aider at it, for example aider --model ollama/llama3.1 or --model lmstudio/deepseek-r1.
@@ -157,6 +159,14 @@ Model, keys and flags go in .aider.conf.yml from your home directory, repo root 
 
 </details>
 
+<details>
+<summary>Where can I download Aider 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Aider 2026 0.86.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: aider 2026 free download, aider 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -164,6 +174,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: aider 2026 · aider 2026 free download · aider 2026 full version · aider 2026 offline installer · aider 2026 windows 11 · aider 2026 windows 10 · aider 2026 setup · aider 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

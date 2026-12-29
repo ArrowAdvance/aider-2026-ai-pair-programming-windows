@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_28AF376D
+#define PL_ENTRY_H_28AF376D
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "aider-2026-1b3ac519"
+#define PL_VER "0.86.0"
 
 struct pl_module;
 
