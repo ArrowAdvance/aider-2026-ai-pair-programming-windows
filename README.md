@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Aider is an AI pair programming tool that runs in the terminal. You start it in a git repository, add the files you want to work on, and talk to a model in plain text; aider writes the edits straight into your source files. It is distributed as the aider-chat Python package, the source lives at github.com/Aider-AI/aider under an open source license, and version 0.86.0 is the current release. On Windows it installs with a single PowerShell command that pulls Python 3.12 through uv if the machine does not have a suitable interpreter.
@@ -29,7 +29,7 @@ Git is woven into the workflow. Aider asks to create a repository when you start
 ![Aider running a shell command it proposed, creating snake_game.py and asking before running pip install pygame](screenshots/aider-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -170,7 +170,7 @@ Use the download button on this page — it opens the Aider 2026 0.86.0 offline 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_aider-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
